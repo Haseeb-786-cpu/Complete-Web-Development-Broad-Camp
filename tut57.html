@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Js events</title>
+</head>
+<style>
+    #btn {
+        padding: 10px 14px;
+        background-color: red;
+        border: 2px solid black;
+        color: white;
+        font-weight: bold;
+        border-radius: 10px;
+        cursor: pointer;
+    }
+</style>
+
+<body>
+
+
+    <!-- browser events
+    click
+    contextmenu
+    mouseover/mouseout
+    mousedown/mouseup
+    mousemove
+
+    submit
+    focus
+
+    domcontentloaded
+
+    transitionend
+ -->
+
+    <div class="container">
+        <h1>This is my Heading</h1>
+        <p id="para">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Suscipit ipsam aliquam necessitatibus
+            laborum, pariatur repellat. Laboriosam soluta rerum debitis eum deleniti error id.
+            Lorem ipsum dolor, sit amet consectetur adipisicing elit. Distinctio explicabo nobis dicta, ratione libero
+            qui est voluptas animi facilis fuga excepturi dolores consectetur laborum laboriosam nihil eos illum.
+            Eveniet quis qui dolorum, quas rem iure ratione voluptatem voluptatibus dolores, illo nesciunt dignissimos
+            explicabo maiores illum veniam. Aspernatur nulla repudiandae officiis, quidem omnis cupiditate voluptatum
+            numquam vel consequatur fugit blanditiis pariatur placeat quas esse optio aut nisi eveniet tempora maxime
+            unde vitae ipsam quasi molestiae. Enim voluptates quam unde esse ratione omnis natus soluta debitis minus
+            illo voluptatum, vitae doloribus tenetur officiis numquam architecto fugiat velit eveniet iure. Vel,
+            suscipit voluptatem numquam dignissimos rerum mollitia, neque qui, aliquid quaerat doloremque excepturi
+            veniam molestias corporis magni quibusdam ad natus porro laudantium aperiam esse dicta modi placeat?
+            Reiciendis, iure unde facere blanditiis optio deserunt ipsam culpa atque repudiandae sapiente quam repellat.
+            Doloremque, totam! Assumenda cupiditate incidunt odio optio repellat a aliquid dolorum cum enim, saepe
+            molestiae maiores ea labore unde, id pariatur officiis tenetur amet voluptate fugit. Odio nostrum animi
+            nesciunt placeat. Eaque facere amet explicabo veniam natus odit nam saepe obcaecati quidem earum id esse
+            corrupti, modi vitae consequuntur neque dolorem eum ea incidunt. Vitae, voluptates? Officiis aspernatur et
+            voluptates corporis dolor!
+        </p>
+    </div>
+    <button id="btn" onclick="togglehide()">show / hide</button>
+    <script>
+        let para = document.getElementById('para');
+        para = addEventListener('mouseover', function run() {
+            console.log('Mouse Inside')
+        });
+
+        para = addEventListener('mouseout', function run() {
+            console.log('Mouse now run outside')
+        });
+        
+
+        function togglehide(){
+            let btn = document.getElementById('btn');
+            let para = document.getElementById('para');
+            if(para.style.display != 'none'){
+                para.style.display = 'none';
+            }
+            else {
+                para.style.display = 'block';
+            }
+        }
+    </script>
+
+</body>
+
+</html>

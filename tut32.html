@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>attribute and nth child pseudo Selectors</title>
+    <style>
+        .container {
+            display: block;
+            width: 233px;
+            margin: auto;
+        }
+
+        input {
+            display: block;
+        }
+
+        input[type='text'] {
+            padding: 23px;
+            border: 2px solid red;
+        }
+
+        a[target] {
+            font-size: 34px;
+            color: violet;
+        }
+
+        a[target='_self'] {
+            font-size: 34px;
+            color: rgb(77, 16, 220);
+        }
+
+        input[type='email'] {
+            color: blue;
+            border: 2px solid black;
+        }
+
+        /* this will apply css for third child */
+        /* li:nth-child(3){
+            color: cyan;
+        }
+
+        li:nth-child(2n+0){
+            color: rgb(200, 50, 13);
+        } */
+
+        /* li:nth-child(2n+2){
+            color: rgb(200, 50, 13);
+        } */
+
+        /* odd child
+        li:nth-child(odd){
+            color: rgb(200, 50, 13);
+        } */
+
+        li:nth-child(even){
+            color: rgb(200, 50, 13);
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1><a href="http://google.com" target="_blank">Go to google</a></h1>
+        <h1><a href="http://facebook.com" target="_self">Go to facebook</a></h1>
+        <form action="" class="form control">
+            <input type="text" placeholder="Enter your name">
+            <input type="email" placeholder="Enter your email">
+            <input type="password" placeholder="Enter your password">
+            <input type="submit" value="Submit">
+
+        </form>
+        <ul>
+            <li class="item" id="item-1">item1</li>
+            <li class="item" id="item-2">item2</li>
+            <li class="item" id="item-3">item3</li>
+            <li class="item" id="item-4">item4</li>
+            <li class="item" id="item-5">item5</li>
+            <li class="item" id="item-6">item6</li>
+            <li class="item" id="item-7">item7</li>
+            <li class="item" id="item-8">item8</li>
+            <li class="item" id="item-9">item9</li>
+            <li class="item" id="item-10">item10</li>
+        </ul>
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Box shadow and text shadow</title>
+    <style>
+        .container{
+            display: flex;
+        }
+        .card{
+            padding: 23px 12px;
+            margin: 23px 12px;
+            /* border: 2px solid red; */
+            background-color: rgb(231 255 253);
+            /* box-shadow: -12px -10px 10px  34px rgb(28 125 125) ; */
+            /* box-shadow: offset-x  offset-y blur-radius  spread-radis color; */
+            /* box-shadow: 12px 10px  rgb(98, 121, 121) ; */
+            /* box-shadow: -7px -5px  10px 34px  rgba(239, 161, 161,0.5); */
+            box-shadow: inset 4px 16px 97px #349074, 10px 9px #4a969b;
+        }
+        .card h2{
+            text-shadow: 3px 4px 2px rgb(255 255 255);
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="card" id="car-1">
+        <h2> This is a css course</h2>
+        <p>I have started css course which does not mean that we will stop this course. We will contue this course to completion .Lorem ipsum dolor sit, amet consectetur adipisicing elit. Aspernatur numquam nesciunt aliquam, dignissimos iste id voluptas beatae? Eaque, inventore at. Corrupti earum cumque ratione magnam sunt commodi hic deserunt distinctio ex, veritatis voluptatibus, amet similique sequi deleniti labore quo officia quod dicta? Dolorem, neque!</p>
+        </div>
+
+        <div class="card" id="car-2">
+        <h2> This is a html course</h2>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Est, excepturi id, quas praesentium provident nulla adipisci, sequi corrupti voluptas reiciendis soluta quo? Officia deleniti sed excepturi. Adipisci deleniti hic reprehenderit dolores minima! Harum quis suscipit sint voluptatem eaque, beatae hic asperiores in omnis esse.</p>
+        </div>
+
+        <div class="card" id="car-3">
+        <h2> card3</h2>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quo commodi voluptas, corporis nulla eveniet cupiditate consequuntur dolorum quibusdam placeat explicabo provident doloribus assumenda neque ipsum libero vitae temporibus quos labore! Quo nemo asperiores soluta maxime. Totam minus obcaecati, quisquam repellat officia necessitatibus quis omnis.</p>
+        </div>
+
+    </div>
+</body>
+
+</html>

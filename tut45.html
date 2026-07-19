@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Grid + Media Quarries</title>
+</head>
+<style>
+    .container {
+        display: grid;
+        grid-gap: 1rem;
+        grid-template-areas:
+            'navbar navbar navbar navbar'
+            'section section section aside'
+            'footer footer footer footer';
+
+    }
+
+    @media only screen and (max-width:300px) {
+        body {
+            background-color: red;
+        }
+
+        span {
+            display: block;
+            text-align: center;
+        }
+
+        aside {
+            display: none;
+        }
+    
+        .container {
+            grid-template-areas:
+                'navbar navbar navbar navbar'
+                'section section section section'
+                'aside aside aside aside'
+                'footer footer footer footer';
+        }
+    }
+        @media only screen and (min-width:300px)and (max-width:500px) {
+            body {
+                background-color: blue;
+            }
+
+            .container {
+                grid-template-areas:
+                    'navbar navbar navbar navbar'
+                    'section section section section'
+                    'aside aside aside aside'
+                    'footer footer footer footer';
+            }
+
+            aside {
+                display: none;
+            }
+
+            span {
+                display: block;
+                text-align: center;
+            }
+        }
+
+        @media only screen and (min-width:500px)and (max-width:800px) {
+            body {
+                background-color: yellow;
+            }
+
+            .container {
+                grid-template-areas:
+                    'navbar navbar navbar navbar'
+                    'section section section section'
+                    'aside aside aside aside'
+                    'footer footer footer footer';
+            }
+
+            span {
+                display: block;
+                text-align: center;
+            }
+        }
+
+        @media only screen and (min-width:800px) {
+            body {
+                background-color: green;
+            }
+        }
+
+        .bdr {
+            border: 2px solid black;
+            padding: 10px 23px;
+            background-color: wheat;
+        }
+
+        nav {
+            grid-area: navbar;
+        }
+
+        Section {
+            grid-area: section;
+        }
+
+        aside {
+            grid-area: aside;
+        }
+
+        footer {
+            grid-area: footer;
+            text-align: center;
+        }
+</style>
+
+<body>
+    <div class="container">
+        <nav class="bdr">
+            <span>Home</span>
+            <span>About</span>
+            <span>Service</span>
+            <span>Contact</span>
+        </nav>
+        <section class="bdr">
+            <h2>Learn css in urdu</h2>
+            <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Vero harum neque facere provident, quas esse. Dignissimos similique iste qui aliquam odio aperiam, quasi commodi ratione sed obcaecati, non numquam! Quod quis laborum voluptate eveniet nihil. Quae pariatur vero maxime est atque, eaque sunt sapiente nobis incidunt doloribus velit reiciendis dolorem accusantium quas repellat quasi commodi ratione inventore? Quis, minus asperiores ad praesentium eligendi blanditiis non beatae distinctio, deserunt quia illum cum accusamus? Sunt similique molestiae voluptas ad cupiditate beatae itaque nemo quaerat odit inventore, perferendis esse assumenda labore quas error recusandae rem molestias nulla eaque dolorem facilis deleniti veniam. Saepe voluptates vitae sint, voluptatibus accusamus facere? Quasi illo aperiam dolorum dolores laudantium iure dignissimos natus ipsa quibusdam. Sapiente minima nihil iure. Sed eveniet laboriosam obcaecati molestias sequi et quis aspernatur explicabo aut iste placeat, delectus natus quos earum beatae. Reiciendis quisquam, rem voluptas repudiandae iste distinctio quidem temporibus cumque laborum suscipit architecto, culpa placeat harum assumenda similique debitis. Accusamus sapiente provident assumenda reiciendis voluptatibus asperiores ut deleniti mollitia enim blanditiis. Saepe, inventore omnis eos autem fuga architecto consequuntur illum veritatis qui ipsam iure cumque! Quidem explicabo perspiciatis consequatur ratione quos nulla nesciunt in dolorum similique adipisci. Doloribus quod ratione ipsum.</p>
+        </section>
+        <aside class="bdr">
+            <h1>More About Us</h1>
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Odio quibusdam accusantium velit iure, eum libero expedita consequuntur quae debitis corrupti veritatis recusandae soluta ullam quam facilis labore mollitia laboriosam tenetur fugit architecto temporibus. Qui ducimus beatae quae quam modi atque odio laudantium accusantium reiciendis repudiandae laboriosam asperiores et vero, recusandae obcaecati! Nesciunt libero modi dicta eum consequuntur quidem et molestias.</p>
+        </aside>
+    </div>
+    <footer class="bdr">copyright with me 2020</footer>
+
+</body>
+
+</html>

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>javascript settimeout and cleartimeout</title>
+</head>
+<body>
+    <div class="container">
+      Time now is <span id="time"></span> 
+   </div>
+
+    <script>
+        console.log("This is a tutorial 58")
+        // setTimeout --> Allows us to run the function once after the interval of time
+        // clearTimeout --> Allows us to repeatedly the function once after the interval of time
+
+        // function greet(name , byetext){
+        //     console.log("Hello good morning " + name + "" + byetext);
+        // }
+
+        //  timeout=setTimeout(greet,5000,"Harry","takecare");
+        //  console.log("timeout")
+
+        // setTimeout(greet,5000,"Harry","takecare");
+
+        function displayTime(){
+            time = new date();
+            console.log(time);
+            document.getElementById('time').innerhtml=time;
+        }
+
+        setInterval(displayTime , 1000);
+
+        </script>
+</body>
+</html>

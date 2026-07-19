@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>more in selectors</title>
+    <style>
+        h1 {
+            background-color: red;
+            color: black;
+            font-weight: bold;
+            text-align: center;
+        }
+
+        /* if p is contained by any li which is contained by div */
+        /* div li p {
+            color: yellow;
+            background-color: green;
+            font-weight: bold;
+        } */
+
+        /* if p is right inside div then this css will be applied */
+        /* div > p {
+            color: yellow;
+            background-color: green;
+            font-weight: bold;
+        } */
+
+        /* if p is right after div and p is next simbling of div */
+        /* div + p{
+            color: white;
+            background-color: red;
+        } */
+    </style>
+</head>
+
+<body>
+    <h1>This is more on selector</h1>
+    <div class="container">
+        <div class="row">
+            <ul>
+                <li class="item">
+                    <p>This is another paragraph inside li</p>
+                </li>
+                <li>This is will not get effected</li>
+                <p>thi is a para inside ul</p>
+            </ul>
+            <p>This is a paragraph</p>
+        </div>
+        <p>Tis is another paragraph</p>
+    </div>
+    <p>This is outer paragraph</p>
+</body>
+
+</html>

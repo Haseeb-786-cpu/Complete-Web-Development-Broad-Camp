@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container {
+            border: 2px solid black;
+            background-color: azure;
+            height: 3444px;
+        }
+
+        /* CSS position: absolute, relative, static(default), fixed, sticky */
+
+        .box {
+            display: inline-block;
+            border: 2px solid rgb(6, 4, 4);
+            width: 150px;
+            height: 150px;
+            margin: 2px;
+        }
+
+        #box3 {
+            /* relative: position the element relative to its normal position and will leave a gap with normal position */
+            /* position: relative; */
+
+            /* absolute: position the element relative to the position and its first parent */
+            /* position: absolute; */
+
+            /* top: 34px;
+            left: 34px; */
+
+            /* fixed:  position the element relative to the browser window
+            position: fixed; */
+            /* bottom: 2px;
+            right: 4px; */
+
+            /* sticky: */
+            position: sticky;
+            top: 3px;
+
+            
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="box" id="box1">1</div>
+        <div class="box" id="box2">2</div>
+        <div class="box" id="box3">chat with us3</div>
+        <div class="box" id="box4">4</div>
+    </div>
+</body>
+
+</html>

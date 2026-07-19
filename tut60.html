@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arrows Functions</title>
+</head>
+
+<body>
+    <div class="container">
+        This is arrow function tutorial.
+    </div>
+    <script>
+        //Arrow Function
+        // let greet = () => {
+        //     console.log('Good Morning');
+        // };
+        let greet = () => console.log('Good Morning');
+
+        // let sum = (a, b) => {
+        //     return a + b
+
+        // }
+        // let sum2 = (a, b) => {
+        //     return a - b
+        // }
+
+        let sum2 = (a, b) => a + b;
+        let half = a => a / 2;
+
+
+
+        greet();
+        setTimeout(() => {
+            console.log("We are inside settimeout")
+        }, 3000);
+
+        let obj1 = {
+            greeting: "good Morning",
+            names: ["haseeb", "ali", "Muneeb", "rehan"],
+            speak() {
+                this.names.forEach((Student) => {
+                    console.log(this.greeting + " ao gi " + Student);
+
+                });
+            }
+        }
+        obj1.speak();
+    </script>
+</body>
+
+</html>

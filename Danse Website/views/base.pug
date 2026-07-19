@@ -1,0 +1,23 @@
+doctype html
+//- layout.pug
+html
+  head
+    title HaSeeB's DANCE Academy
+    block scripts
+    block style
+  body
+    nav#navbar 
+      ul
+         div#logo
+             img(src="/static/img/logo.jpeg")
+             | HDA 
+         li #[a(href="/") Home]
+         li #[a(href="/") About]
+         li #[a(href="/") Services]
+         li #[a(href="/") Class Info]
+         li #[a(href="/contact") Contact Us]
+         
+    block content
+    footer#footer 
+      |  copyright © 2025 HaseebDanceAcademy.com | All right reserved
+

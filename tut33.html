@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Before and after pseudo selector</title>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,100..900;1,100..900&family=Special+Gothic+Expanded+One&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            margin: 0px;
+            padding: 0px;
+            background-color: rgb(238, 232, 232);
+            color:white;
+            background: url(https://avatars.mds.yandex.net/i?id=9c74f354b8b1d5c3fdbaeaf70b6003c3e45d0f05-4034590-images-thumbs&n=13)no-repeat center center/cover;
+        }
+
+        .navigation {
+            font-family: "Special Gothic Expanded One", sans-serif;
+            font-size: 20px;
+            display: flex;
+        }
+
+        li{
+            list-style: none;
+            padding: 20px 23px;
+        }
+        section {
+            height: 344px;
+            margin: 3px 250px;
+            display: flex;
+            flex-direction: column;
+            align-items:center;
+            justify-content: center;
+        }
+
+        /* section::after{
+
+            content: "this is a content";
+        } */
+         h1{
+            font-family: "Special Gothic Expanded One", sans-serif;
+            font-size: 4rem;
+         }
+         p{
+            text-align: center;
+            color: rgb(255, 255, 255);
+            font-size: 27px;
+         }
+         hr{
+            color: rgb(255, 255, 255);
+         }
+    </style>
+</head>
+
+<body>
+    <header>
+        <nav class="navbar">
+            <ul class="navigation">
+                <li class="item">Home</li>
+                <li class="item">About</li>
+                <li class="item">Services</li>
+                <li class="item">Contact us</li>
+            </ul>
+        </nav>
+    </header>
+        <section>
+            <h1>Welcome to codding world</h1>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dignissimos iusto qui possimus blanditiis
+                impedit laboriosam totam neque saepe fugit, mollitia id iste ratione libero laborum eius doloremque,
+                similique debitis odit eveniet incidunt! Quo, asperiores.</p>
+        </section>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+<hr>
+</body>
+
+</html>
